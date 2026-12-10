@@ -231,6 +231,12 @@ local Window = require(SLAB_PATH .. '.Internal.UI.Window')
 			EnableDocks
 			DisableDocks
 			SetDockOptions
+
+		DisableDocks:
+			Left
+			Right
+			Bottom
+
 --]]
 local Slab = {}
 
